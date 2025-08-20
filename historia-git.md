@@ -1,0 +1,3 @@
+O Git foi criado em 2005 por Linus Torvalds, o mesmo criador do Linux, para gerenciar o desenvolvimento do kernel do Linux. Ele surgiu porque as ferramentas de controle de versão existentes na época não atendiam às necessidades do projeto, especialmente em termos de desempenho, segurança e suporte a desenvolvimento distribuído.
+
+O Git é um sistema de controle de versão distribuído, ou seja, cada desenvolvedor tem uma cópia completa do repositório. Isso permite trabalhar offline, facilita a colaboração e garante a integridade dos dados. Desde então, o Git se tornou a ferramenta de versionamento mais popular do mundo, sendo usada em projetos de todos os tamanhos, inclusive hospedados em plataformas como GitHub, GitLab e Bitbucket.
